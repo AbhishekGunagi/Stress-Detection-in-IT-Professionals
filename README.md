@@ -21,7 +21,7 @@ The project trains a Random Forest classifier on physiological feature data, ser
 | Data       | WESAD-style physiological signal dataset |
 
 ## Project Structure
-
+ ```text
 Stress Detection in IT Professionals/
 ├── client/                 # React frontend
 │   └── src/
@@ -40,7 +40,7 @@ Stress Detection in IT Professionals/
 │       └── raw_subset/     # Raw BVP/EDA sample recordings
 ├── requirements.txt
 └── README.md
-
+```
 ## Getting Started
 
 ### Prerequisites
