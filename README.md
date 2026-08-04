@@ -23,21 +23,21 @@ The project trains a Random Forest classifier on physiological feature data, ser
 ## Project Structure
 
 Stress Detection in IT Professionals/
-├── client/ # React frontend
-│ └── src/
-│ ├── components/ # Dashboard, Graphs, Charts, Nav, etc.
-│ ├── API.js # API client (predict, test cases, results)
-│ └── App.jsx
-├── server/ # Flask backend
-│ ├── app.py # API routes
-│ ├── model.py # Model loading & prediction logic
-│ └── test_results/ # Sample prediction results (JSON)
-├── model/ # Model training
-│ ├── model.ipynb # Exploratory analysis & feature selection
-│ ├── train_model.py # Training script (generates trained_model.sav)
-│ └── data/
-│ ├── merged.csv # Preprocessed feature dataset
-│ └── raw_subset/ # Raw BVP/EDA sample recordings
+├── client/                 # React frontend
+│   └── src/
+│       ├── components/     # Dashboard, Graphs, Charts, Nav, etc.
+│       ├── API.js          # API client (predict, test cases, results)
+│       └── App.jsx
+├── server/                 # Flask backend
+│   ├── app.py              # API routes
+│   ├── model.py            # Model loading & prediction logic
+│   └── test_results/       # Sample prediction results (JSON)
+├── model/                  # Model training
+│   ├── model.ipynb         # Exploratory analysis & feature selection
+│   ├── train_model.py      # Training script (generates trained_model.sav)
+│   └── data/
+│       ├── merged.csv      # Preprocessed feature dataset
+│       └── raw_subset/     # Raw BVP/EDA sample recordings
 ├── requirements.txt
 └── README.md
 
